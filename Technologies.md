@@ -17,3 +17,12 @@ Afin de faciliter l'apprentissage des frères, et aussi la mise en place du proj
 ## Stockage
 
 * Amazon S3 (**à analyser**): 
+
+## Outils
+
+* Jira : outil très commun en entreprise, et facile à utiliser et customiser pour la gestion et suivi des tâches 
+* GitHub : dépot de code et wiki
+* Confluence : lien ajouté avec Jira mais peu développer **(faut-il le garder ?)**
+* Space : utilisé en alternative de Jira, trop compliqué et limité, on décide de passer à par Jira
+* IntelliJ : ide par défaut pour du Java, on aura des license ultimate car le projet est open source
+* Todoist (**choix perso Fodil**) :  à faire
