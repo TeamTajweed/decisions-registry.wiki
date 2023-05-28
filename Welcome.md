@@ -1,1 +1,0 @@
-We will track all the decisions we made, and why, so that anyone can understand why and how we chose a solution over another
