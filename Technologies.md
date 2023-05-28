@@ -25,5 +25,5 @@ Afin de faciliter l'apprentissage des frères, et aussi la mise en place du proj
 * Confluence : lien ajouté avec Jira mais peu développer **(faut-il le garder ?)**
 * Space : utilisé en alternative de Jira, trop compliqué et limité, on décide de passer à par Jira
 * IntelliJ : ide par défaut pour du Java, on aura des license ultimate car le projet est open source
-* Todoist (**choix perso Fodil**) :  à faire
+* Todoist (**choix perso Fodil**) :  voir avancée des taches et tracker le travail individuel
 * Discord: Permet de parler (utilisé parce que facile d'ajouter des fonctionnalités, et utilisé par tout le monde dans le groupe initial)
