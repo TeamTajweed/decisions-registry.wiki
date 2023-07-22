@@ -12,7 +12,7 @@ Afin de faciliter l'apprentissage des frères, et aussi la mise en place du proj
 
 ## Bases de données
 
-* MongoDB (**à analyser**) : par défaut, à discuter
+* Postgres : besoin d'SQL, par défaut, à discuter
 
 ## Stockage
 
